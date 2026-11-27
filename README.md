@@ -108,7 +108,7 @@ Some CaRU stochastic/spatial models:
 - Greenstein 2002 builds on Rice 1999 and Winslow 1999
 - Lovell et al 2004 created a SAN model with a spatial gradient of heterogeneity
 - Tanskanen 2005 builds on Greenstein 2002
-- Greenstein 2006 builds on Greenstein 2002
+- Greenstein 2006 builds on Greenstein 2002 https://github.com/ModelDBRepository/62286
 - Flaim et al 2006 modified Greenstein 2006
 - Stern 2014 built a sparking SAN model based on Maltsev 2009
 - Voigt 2014 built a CaRU model based on Voigt 2013
